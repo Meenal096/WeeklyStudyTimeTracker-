@@ -1,0 +1,12 @@
+# Test Results
+
+Record the actual date and outcomes after running the project on your computer.
+
+| Test | Input / condition | Expected result | Actual result |
+|---|---|---|---|
+| Valid entry | Day 1, Python, 45 minutes | Session saved to CSV | To be completed |
+| Invalid minutes | 0 minutes | Entry rejected with a clear message | To be completed |
+| Non-numeric input | Enter text instead of minutes | ValueError handled with a clear message | To be completed |
+| Missing CSV | Temporarily rename study_log.csv, then run analysis | Clear missing-file message; no crash | To be completed |
+| Reload saved data | Add a session, exit, restart, view sessions | Previous session appears | To be completed |
+| Charts | Choose Display Charts | Bar and line charts generated | To be completed |
